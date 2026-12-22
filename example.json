@@ -1,0 +1,56 @@
+{
+  "prompt": "Convert 2 km to meters. Show one calculation.",
+  "responses": {
+    "A": "2 × 1,000 = 2,000 meters.",
+    "B": "2,000 meters.",
+    "C": "2 × 100 = 200 meters."
+  },
+  "rubric": [
+    "accuracy",
+    "instructions"
+  ],
+  "votes": [
+    {
+      "reviewer": 1,
+      "winner": "A",
+      "loser": "B",
+      "criterion": "instructions",
+      "reason": "A shows the calculation."
+    },
+    {
+      "reviewer": 2,
+      "winner": "A",
+      "loser": "B",
+      "criterion": "instructions",
+      "reason": "B omits the calculation."
+    },
+    {
+      "reviewer": 1,
+      "winner": "A",
+      "loser": "C",
+      "criterion": "accuracy",
+      "reason": "C uses the wrong factor."
+    },
+    {
+      "reviewer": 2,
+      "winner": "A",
+      "loser": "C",
+      "criterion": "accuracy",
+      "reason": "Only A is correct."
+    },
+    {
+      "reviewer": 1,
+      "winner": "B",
+      "loser": "C",
+      "criterion": "accuracy",
+      "reason": "B has the right value."
+    },
+    {
+      "reviewer": 2,
+      "winner": "C",
+      "loser": "B",
+      "criterion": "instructions",
+      "reason": "C attempts the requested calculation."
+    }
+  ]
+}

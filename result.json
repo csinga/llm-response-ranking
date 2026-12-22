@@ -1,0 +1,27 @@
+{
+  "ranking": [
+    {
+      "id": "A",
+      "score": 0.8617
+    },
+    {
+      "id": "B",
+      "score": -0.4308
+    },
+    {
+      "id": "C",
+      "score": -0.4308
+    }
+  ],
+  "reviewer_agreement": 0.6667,
+  "disputed_pairs": [
+    [
+      "B",
+      "C"
+    ]
+  ],
+  "criterion_counts": {
+    "instructions": 3,
+    "accuracy": 3
+  }
+}
